@@ -1,0 +1,47 @@
+{
+  "company": "Zomato",
+  "overview": "Zomato is India's leading food delivery and restaurant discovery platform that connects customers with restaurants for food delivery, dining, and takeaway services.",
+  "products": {
+    "food_delivery": "Order food from nearby restaurants with doorstep delivery.",
+    "dining": "Discover restaurants, book tables, and explore dining experiences.",
+    "zomato_gold": "A premium membership offering dining benefits and food ordering offers.",
+    "zomato_for_business": "A suite of tools for restaurants including order management, analytics, and promotions."
+  },
+  "target_customers": [
+    "Food lovers looking for fast delivery",
+    "People exploring dining options",
+    "Restaurants wanting more visibility and online orders",
+    "Users seeking discounts and premium dining offers"
+  ],
+  "pricing": {
+    "food_delivery": "No subscription required. Delivery charges vary by location and restaurants.",
+    "zomato_gold": "Paid membership with monthly or annual pricing (varies by city).",
+    "business_suite": "Pricing available upon request for restaurants."
+  },
+  "faq": [
+    {
+      "q": "What does Zomato do?",
+      "a": "Zomato helps users discover restaurants, order food online, and explore dining experiences."
+    },
+    {
+      "q": "Do you have a free tier?",
+      "a": "Yes! Using Zomato for food delivery and restaurant search is completely free. Premium features like Zomato Gold are paid."
+    },
+    {
+      "q": "Who is Zomato for?",
+      "a": "Zomato is for everyday food lovers, diners, and restaurants looking to grow their business."
+    },
+    {
+      "q": "How much is Zomato Gold?",
+      "a": "Zomato Gold is a paid membership with pricing that varies by city. Users can check current pricing inside the Zomato app."
+    },
+    {
+      "q": "Does Zomato offer restaurant tools?",
+      "a": "Yes. Zomato for Business provides analytics, promotions, online ordering, and dashboard tools for restaurants."
+    },
+    {
+      "q": "Can restaurants join Zomato?",
+      "a": "Yes. Restaurants can partner with Zomato using Zomato for Business. Onboarding help is available."
+    }
+  ]
+}
